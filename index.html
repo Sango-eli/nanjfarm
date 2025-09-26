@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <title>Nanj Farm</title>
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar animate-scroll">
+        <div class="nav-logo">
+            <img src="nanj.png" alt="Nanj Farm Logo">
+            <span>NANJ FARM</span>
+        </div>
+        <button class="nav-toggle" aria-label="Toggle navigation">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    <!-- Banner for Nanj Farm -->
+    <div class="banner animate-scroll">
+        <!-- Newsletter Signup Section -->
+        <section class="newsletter-section" id="newsletter">
+            <h2>Subscribe to Our Newsletter</h2>
+            <p>Get updates, offers, and poultry tips delivered to your inbox!</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Enter your email address" required>
+                <button type="submit">Subscribe</button>
+            </form>
+            <div class="newsletter-success">Thank
+                you for subscribing!</div>
+        </section>
+        <img src="nanj.png" alt="Nanj Farm Logo" class="banner-logo">
+        <div class="banner-text">
+            <h1>NANJ FARM</h1>
+            <p class="banner-slogan">Quality Poultry for Home & Business</p>
+        </div>
+    </div>
+    <header class="animate-scroll">
+        <video class="header-bg-video" autoplay muted loop playsinline webkit-playsinline>
+            <source src="nanjfarm(22).mp4" type="video/mp4">
+        </video>
+        <h1>NANJ FARM</h1>
+        <img src="nanj.png" alt="">
+        <video class="header-bg-video" autoplay muted loop playsinline webkit-playsinline>
+            <source src="nanjfarm(22).mp4" type="video/mp4">
+        </video>
+        <!-- Contact form using Formspree -->
+        <form action="https://formspree.io/f/mwkgrqzv" method="POST" class="contact-form">
+            <input type="email" name="email" placeholder="Your email address" required>
+            <input type="text" name="message" placeholder="Type your message here" required>
+            <button type="submit">Send to Nanj Farm</button>
+        </form>
+    </header>
+    <section id="about" class="about-section animate-scroll">
+        <h2>Welcome to Nanj farm co.ltd UG</h2>
+        <p>
+            Nanj Farm is a leading poultry company based in Nakaseke Trading Center in Nakaseke District, Uganda.<br>
+            We specialize in the rearing of high-quality hens.<br>
+            Our farm is dedicated to providing healthy and well-cared-for poultry, ensuring that each hen is raised in
+            optimal conditions until it is ready for sale.<br>
+            We cater to both home and business customers, supplying hens that are ideal for household consumption as
+            well as commercial purposes.<br>
+            At Nanj Farm, we are committed to excellence, reliability, and supporting the local community with fresh,
+            ready-to-use poultry products.
+        </p>
+
+        <!-- Blog/News Section -->
+        <section class="blog-section animate-scroll">
+            <h2>Farm News & Poultry Tips</h2>
+            <div class="blog-cards">
+                <article class="blog-card">
+                    <img src="hen1 (3).jpg" alt="Farm News">
+                    <div class="blog-content">
+                        <h3>How to Choose Healthy Hens</h3>
+                        <p>Learn what to look for when selecting hens for your home or business. Our experts share tips
+                            on health, behavior, and more.</p>
+                        <span class="blog-date">September 2025</span>
+                    </div>
+                </article>
+                <article class="blog-card">
+                    <img src="Untitled (18).png" alt="Poultry Tips">
+                    <div class="blog-content">
+                        <h3>Feeding for Better Egg Production</h3>
+                        <p>Discover the best feeding practices to boost egg production and keep your flock healthy
+                            year-round.</p>
+                        <span class="blog-date">August 2025</span>
+                    </div>
+                </article>
+                <article class="blog-card">
+                    <img src="hen1 (1).jpg" alt="Community Story">
+                    <div class="blog-content">
+                        <h3>Community Success: Local Farmer Spotlight</h3>
+                        <p>Meet one of our customers who grew their business with Nanj Farm hens. Inspiring stories from
+                            Nakaseke District.</p>
+                        <span class="blog-date">July 2025</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Products & Services Section -->
+        <section id="products" class="products-section animate-scroll">
+            <h2>Our Products & Services</h2>
+            <div class="products-grid">
+                <div class="product-card animate-scroll">
+                    <img src="Untitled (18).png" alt="Brown Hen">
+                    <h3>Brown Hens</h3>
+                    <p>We rear and sell strong, healthy brown hens, perfect for both home and business use. Our hens are
+                        raised in clean, safe environments for the best quality.</p>
+                </div>
+                <div class="product-card animate-scroll">
+                    <img src="Untitled (19).png" alt="White Hen">
+                    <h3>White Hens</h3>
+                    <p>Our white hens are known for their productivity and health. Ideal for egg production and poultry
+                        businesses.</p>
+                </div>
+                <div class="product-card animate-scroll">
+                    <img src="hen1 (1).jpg" alt="Free-range Hen">
+                    <h3>Free-range Hens</h3>
+                    <p>We also offer free-range hens, raised naturally for customers who value organic and ethical
+                        poultry farming.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section animate-scroll">
+            <h2>Contact Us</h2>
+            <div class="contact-links">
+                <a href="tel:+256781096164" class="contact-btn call-btn">Call: +256 781 096164</a>
+                <a href="https://wa.me/256781096164" class="contact-btn whatsapp-btn" target="_blank" rel="noopener">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp"
+                        class="whatsapp-icon"> WhatsApp: +256 781 096164
+                </a>
+            </div>
+        </section>
+        <div class="work-content">
+            <div class="work-sales">
+                <h2>Direct Sales</h2>
+                <p>We sell our hens directly from our farm to customers, ensuring freshness and quality. Visit us at
+                    Nakaseke Trading Center to pick up your order or arrange for delivery.</p>
+                <div class="work-video-wrapper">
+                    <video id="video2" autoplay muted loop>
+                        <source src="VID-20250828-WA0129.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+            </div>
+            <div class="work-contact">
+                <h3>Contact Us</h3>
+                <div class="work-contact-links">
+                    <a href="tel:+256781096164" class="contact-link"><button>Call</button></a>
+
+                    <a href="https://wa.me/256781096164" class="contact-link">
+                        <button>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp"
+                                class="whatsapp-icon">WhatsApp
+                        </button>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="userneed animate-scroll">
+            <h2>Your Needs, Our Priority</h2>
+            <p>At Nanj Farm, we are dedicated to meeting the unique needs of every customer. Whether you are a
+                family seeking fresh, healthy hens for your home or a business looking for a reliable poultry
+                supplier, we have you covered.</p>
+            <div class="userneed-gallery">
+                <figure>
+                    <img src="hen1 (1).jpg" alt="Healthy Hens">
+                    <figcaption>Healthy Hens Ready for Sale</figcaption>
+                </figure>
+                <figure>
+                    <img src="hen1 (3).jpg" alt="Satisfied Customers">
+                    <figcaption>Customer Satisfaction is Our Goal</figcaption>
+                </figure>
+            </div>
+            <p>We pride ourselves on quality, service, and flexibility. Our team is always ready to listen, advise,
+                and deliver poultry solutions tailored to your requirements. Experience the Nanj Farm difference
+                today!</p>
+            <a href="https://wa.me./256781096164"><button class="userneed-btn">Contact Us for a Custom
+                    Quote</button></a>
+        </div>
+    </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="nanj.png" alt="Nanj Farm Logo">
+                <span>NANJ FARM</span>
+            </div>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#products">Products</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-contact">
+                <a href="tel:+256781096164">Call: +256 781 096164</a> |
+                <a href="https://wa.me/256781096164" target="_blank" rel="noopener">WhatsApp</a>
+            </div>
+            <div class="footer-social">
+                <a href="https://wa.me/256781096164" target="_blank" rel="noopener" aria-label="WhatsApp">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" />
+                </a>
+                <!-- Add more social icons if needed -->
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2025 Nanj Farm. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Widget -->
+    <a href="https://wa.me/256781096164" class="whatsapp-float" target="_blank" rel="noopener"
+        aria-label="Chat on WhatsApp">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" />
+    </a>
+</body>
+
+</html>
